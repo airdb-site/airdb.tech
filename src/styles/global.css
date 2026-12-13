@@ -238,15 +238,10 @@ main { position: relative; z-index: 1; }
   .hero-term { max-width: 560px; }
 }
 
-/* staggered load reveal */
+/* Keep the research headline visible while the terminal enters. */
+.hero-copy .hero-sub { text-wrap: pretty; }
 @media (prefers-reduced-motion: no-preference) {
-  .hero-copy > * { opacity: 0; transform: translateY(14px); animation: rise .7s cubic-bezier(.2, .7, .2, 1) forwards; }
-  .hero-copy > *:nth-child(2) { animation-delay: .08s; }
-  .hero-copy > *:nth-child(3) { animation-delay: .16s; }
-  .hero-copy > *:nth-child(4) { animation-delay: .24s; }
-  .hero-copy > *:nth-child(5) { animation-delay: .32s; }
-  .hero-copy > *:nth-child(6) { animation-delay: .4s; }
-  .hero-term { opacity: 0; animation: rise .8s .3s cubic-bezier(.2, .7, .2, 1) forwards; }
+  .hero-term { opacity: 0; animation: rise .45s ease-out forwards; }
 }
 @keyframes rise { to { opacity: 1; transform: none; } }
 
