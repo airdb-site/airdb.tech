@@ -12,14 +12,14 @@
     "test:browser": "node tests/site-review.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
-    "astro": "^7.4.13"
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.1"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@axe-core/playwright": "4.14.1",
-    "playwright": "1.65.1",
     "@emnapi/runtime": "1.11.3",
+    "playwright": "1.65.1",
     "typescript": "6.0.3"
   }
 }
